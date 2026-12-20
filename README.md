@@ -12,12 +12,6 @@
 
 ### A bit about me
 
-I'm a software engineer who kept running into problems
-nobody had built the right tools for yet. I care about architecture that holds up under real
-usage, not just demos — and about building things in and for Africa that don't feel like an
-afterthought of tools built elsewhere.
-
-
 I'm broadly a **cloud and systems engineer** — I've done deep work across serverless and edge
 computing, but also containers, databases, networking, and traditional cloud architectures.
 The specific vendor changes depending on the problem; what doesn't change is how I think about
@@ -27,16 +21,14 @@ reliability, cost, and scale.
 
 ### What I'm building
 
-- **DevBlock Ottral** — AI-native Cloud Enterprise Operating System.
+- **Mesage** — Mesage is a unified messaging platform that simplifies communication and manages interactions across multiple channels from a single interface..
 
 ---
 
 ### How I work
 
 I think of engineering as a craft that includes judgment, knowing when to
-build vs. buy, when to optimize vs. ship, when to automate vs. do it by hand. I lean heavily
-into AI-assisted and AI-native workflows, not because it's trendy, but because it genuinely
-wonderful.
+build vs. buy, when to optimize vs. ship, when to automate vs. do it by hand. 
 
 ---
 
