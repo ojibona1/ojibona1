@@ -3,7 +3,7 @@
 
 ### A bit about me
 
-I'm broadly a **cloud and systems engineer** — I've done deep work across serverless and edge
+I'm broadly a **Researcher** — I've done deep work across serverless and edge
 computing, but also containers, databases, networking, and traditional cloud architectures.
 The specific vendor changes depending on the problem; what doesn't change is how I think about
 reliability, cost, and scale.
@@ -12,8 +12,7 @@ reliability, cost, and scale.
 
 ### How I work
 
-I think of engineering as a craft that includes judgment, knowing when to
-build vs. buy, when to optimize vs. ship, when to automate vs. do it by hand. 
+I think of engineering as a craft that includes judgment. 
 
 ---
 
