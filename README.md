@@ -1,13 +1,5 @@
 <h1 align="center">Hi 👋, I'm Odunayo Jibona</h1>
 <h3 align="center">Software | Cloud | ML & AI</h3>
-
-<p align="center">
-  I build systems. My work sits at the intersection of software engineering,
-  infrastructure design, and applied AI: figuring out how frontier models actually plug into
-  the messy reality of businesses, payments, and connectivity, especially in markets that get
-  overlooked by mainstream tooling.
-</p>
-
 ---
 
 ### A bit about me
