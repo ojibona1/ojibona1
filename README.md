@@ -10,12 +10,6 @@ reliability, cost, and scale.
 
 ---
 
-### What I'm building
-
-- **Mesage** — Mesage is a unified messaging platform that simplifies communication and manages interactions across multiple channels from a single interface..
-
----
-
 ### How I work
 
 I think of engineering as a craft that includes judgment, knowing when to
