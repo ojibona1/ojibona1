@@ -31,7 +31,7 @@ build vs. buy, when to optimize vs. ship, when to automate vs. do it by hand.
 <a href="https://www.facebook.com/profile.php?id=61590982342202" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="odunayo jibona" height="30" width="40" /></a>
 </p>
 
-<p align="center">📫 ayo@devblocktechnologies.com</p>
+<p align="center">📫 ojibona1@gmail.com</p>
 
 <p align="center">
   <i>Systems thinker. Builder.</i>
