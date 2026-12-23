@@ -5,8 +5,6 @@
 
 I'm broadly a **Researcher** — I've done deep work across serverless and edge
 computing, but also containers, databases, networking, and traditional cloud architectures.
-The specific vendor changes depending on the problem; what doesn't change is how I think about
-reliability, cost, and scale.
 
 ---
 
