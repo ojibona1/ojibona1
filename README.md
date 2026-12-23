@@ -1,6 +1,5 @@
 <h1 align="center">Hi 👋, I'm Odunayo Jibona</h1>
 <h3 align="center">Software | Cloud | ML & AI</h3>
----
 
 ### A bit about me
 
